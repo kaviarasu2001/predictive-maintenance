@@ -34,3 +34,5 @@ Final model (Gradient Boosting, engineered features, threshold 0.435) on the hel
 | 0.949 | 0.824 | 0.882 | 0.905 |
 
 Confusion matrix: 1,929 true
+![Low risk](demo_low_risk.png)
+![High risk](demo_high_risk.png)
